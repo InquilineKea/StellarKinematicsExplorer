@@ -1,0 +1,5 @@
+{
+  "name": "Stellar Kinematics: Nyx Stream vs Sol",
+  "description": "An interactive simulation and data visualization comparing the angular momentum (J-value) dispersion of the Nyx stellar stream against the 500 closest stars to our Sun (Sol).",
+  "requestFramePermissions": []
+}
